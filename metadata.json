@@ -1,0 +1,8 @@
+{
+  "name": "TOSLIM RACING 3D: Ultimate Race Master",
+  "description": "Realistic 3D mobile car racing game by TOSLIM GAMER featuring the Red Apex GT-R, dynamic tracks, nitro boosts, AI rivals, traffic racing, and responsive mobile multi-touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
